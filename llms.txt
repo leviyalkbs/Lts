@@ -1,0 +1,14 @@
+# Levi Topup Store
+
+> Sri Lankan online game top-up store (https://levitopupstore.online/). Customers pay in LKR, enter their Player ID / UID, upload a payment receipt, and the order is verified and topped up. Digital codes (gift cards, game keys, AI tool accounts) are delivered by email.
+
+## Games
+Blood Strike, Mobile Legends, PUBG Mobile, Call of Duty Mobile (Garena), Free Fire, Roblox, Racing Master.
+
+## Each game page explains
+- How to find your game ID
+- Why choose Levi Topup Store
+- How to purchase from Levi Topup Store
+
+## Contact
+Support tickets and live chat on the website.
